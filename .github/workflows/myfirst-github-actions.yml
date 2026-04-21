@@ -1,9 +1,9 @@
-name: Run shell commands
+name: Run Shell Commands
 on: [push]
 
 jobs:
- run-shell-command:
-   runs-on: ubuntu-latest
-   steps:
-     -name: Echo a String
-      run: echo "Hello! Welcome to Agentic DevSecOps Classroom Training"
+  run-shell-command:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Echo a String
+        run: echo "Hello! Welcome to Agentic DevSecOps"
